@@ -7,22 +7,25 @@
 
 
 ## Detectable malicious behaviors
-- Typo-squatting 
+- Typo-squatting attack
 - Dependency confusion attack 
 
 
 
 ## How to Use
-#### [Mode 1] Generate a report for a specific package:
+#### [Mode 1] Generate a report for a specific npm package:
 Generate a report based on a package name and version
 
 ```
 $ git clone https://github.com/Hee-won/MalScan.git
-$ cd MalScan
+$ cd MalScan/scripts
 $ python3 main.py <PKG_NAME> [PKG_VERSION]
 ```
-#### [Mode 2] Check registry configuration of the current environment:
+#### [Mode 2] Check registry configuration of the current npm environment:
 ```
-$ python3 check_registry
+$ python3 check_registry.py
 ```
-
+#### [Mode 3] Safely inspect setup.py for PyPI packages before installation:
+```
+$ python3 check_setup_py.py <PKG_NAME> [PKG_VERSION]
+```
